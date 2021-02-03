@@ -31,11 +31,10 @@
 
 ## Topics to be covered
 
-Suggestions:
-- Pius: Arrays/Strings, Linked Lists, Hashmap/Dicts, 
-- How about other skills like communication, soft skills, etc?
-  - use workshops in-between the sessions
-  - ..
+For the pilot, we will only cover Section I of the curriculum:
+> **I: Foundational Data Structures and Concepts:** Arrays and Strings, Stacks and Queues, Linked Lists, Dictionaries and Hash-maps, Big-O Analysis.
+
+- Each topic taking 1 week. This means we will spill a little into March to complete our micro-pilot.
 
 ## what's next for trainers?
 

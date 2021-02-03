@@ -5,7 +5,7 @@
 1. topic selection for trainers
 1. what next for trainers?
 1. selection of candidates for the pilot: TBD 
-1. do we close the applications?
+1. do we close the applications? No, we'll leave it rolling
 1. which topics do we cover for the pilot
 1. pedagogy approach -> how do we deliver content, engage students in-between sessions, etc.
 1. sessions (2 sessions a week)
@@ -29,6 +29,39 @@
 - TBD: Loice to set up the meeting for selection
 - **Selection Committee:** Pius, Loice, Charity, Collins, Amb. Felix, Amb. Julia
 
+## Topics to be covered
+
+Suggestions:
+- Pius: Arrays/Strings, Linked Lists, Hashmap/Dicts, 
+- How about other skills like communication, soft skills, etc?
+  - use workshops in-between the sessions
+  - ..
+
+## what's next for trainers?
+
+- Recommended platforms to get material and sample questions for your sessions:
+  - Main "text":
+    - [LeetCode](https://leetcode.com)
+    - [Geeks4Geeks](https://geeksforgeeks.org)
+    - [http://algorithms.wtf](http://jeffe.cs.illinois.edu/teaching/algorithms/)
+    - [Visual Algorithms](https://visualgo.net/en)
+  - Other recommended:
+    - [Prof. Abdul series on Algorithms - YouTube](https://www.youtube.com/watch?v=0IAPZzGSbME&list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O)
+    - [Project Euler](https://projecteuler.net/)
+    - [Algorithm Design Manual by Skiena](https://www.algorist.com/) | [amzn](https://www.amazon.com/gp/product/3030542556/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=3030542556&linkCode=as2&tag=algorist-20&linkId=00b8675b374dcd56244e23efeecc80b0) | [coursera free series]()
+    - ..
+
+## Pedagogy Approach
+
+- Break-out sessions ("unconferences"):
+  - Fireside chats
+  - Workshops on other side topics, e.g. communication, MS interview process, negotiations, 
+  - AMAs
+  - ..
+  - "GoL TV" anyone? :) subscribe, like...
+  - We make it "open mic" of sorts, where any mentor or trainer comes up with a topic and it's scheduled in
+  - We will need to spread the sessions across the whole 3 months 💯
+  - 
 
 ## Questions / ETC
 

@@ -10,8 +10,7 @@
 1. pedagogy approach -> how do we deliver content, engage students in-between sessions, etc.
 1. sessions (2 sessions a week)
 1. Teams tenant - Josh!
-1. Define the roles (mentors and trainers)
-1. go over the applications
+1. ~Define the roles (mentors and trainers)~ - Ruth/Nandaa took this up.
 
 
 ## House Keeping
@@ -35,6 +34,8 @@ For the pilot, we will only cover Section I of the curriculum:
 > **I: Foundational Data Structures and Concepts:** Arrays and Strings, Stacks and Queues, Linked Lists, Dictionaries and Hash-maps, Big-O Analysis.
 
 - Each topic taking 1 week. This means we will spill a little into March to complete our micro-pilot.
+
+> ℹ **NOTE:** The topics were patterned around [**HackerRank's Interview Kit**](https://www.hackerrank.com/interview/interview-preparation-kit)
 
 ## what's next for trainers?
 

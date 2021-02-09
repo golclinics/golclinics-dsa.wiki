@@ -51,6 +51,9 @@ For the pilot, we will only cover Section I of the curriculum:
     - [Algorithm Design Manual by Skiena](https://www.algorist.com/) | [amzn](https://www.amazon.com/gp/product/3030542556/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=3030542556&linkCode=as2&tag=algorist-20&linkId=00b8675b374dcd56244e23efeecc80b0) | [coursera free series]()
     - [CLRS](https://mitpress.mit.edu/books/introduction-algorithms-third-edition)
     - [Back to Back SWE](https://www.youtube.com/c/BackToBackSWE)
+    - https://www.coursera.org/learn/algorithms-part1#syllabus
+    - https://www.coursera.org/learn/algorithms-part2#syllabus
+
 
 - What should trainers do?
   - prepare the content way advance

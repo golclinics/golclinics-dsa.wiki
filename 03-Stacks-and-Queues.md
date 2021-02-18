@@ -1,5 +1,5 @@
 Stacks and Queues
-# 1. Stacks
+# 1. Stacks - Liyosi
 ```
 Tuesday: Feb 23, 2021, 8:00 - 9 am EAT
 ```
@@ -9,22 +9,28 @@ Tuesday: Feb 23, 2021, 8:00 - 9 am EAT
 > ℹ Have a time keeper
 
 ### Tools
- - Use python and python notebook
+ - Use python and python notebook / notes and code snippets
+
 ### Lesson plan
 - 5 min: ice-break
 - 10 min: warm up challenge - // todo
-- 10 min: Introduce stack data structure
+- 10 min: Introduce stack data structure:
+    - Plates (LIFO)
+    - Browser history
+
 - 20 min: How it's implemented
   - Gradual progress from fundamentals (lists)
    - Better ways to implement:
               - O(n)
-- 10 min: Applications/Use cases for stacks
+- 10 min: Applications/Use cases for stacks:
+   - Function invocation (Recursion - later)
+  
 
 _Further reading_
 -  https://app.codility.com/programmers/lessons/7-stacks_and_queues/
 ## In-class challenges
 
-- // todo
+- Looking for balancing parenthesis
 - // todo
 
 ## Assignments
@@ -37,34 +43,50 @@ Finish // add hackerrank challenge by Thursday 02/25.
 - // Add further reading links
 
 
-# 2. Queues
+# 2. Queues - George
 
 ```
 Thursday: Feb 24, 2021, 8:00 - 9 am EAT
 ```
-
-## Content and Plan
-
 > ℹ Have a time keeper
 
+### Tools
+ - Use python and python notebook
+### Lesson plan
 - 5 min: ice-break
 - 10 min: warm up challenge - // todo
-- 10 min: // todo
-- 20 min: // todo
-- 10 min: // todo
+  - Bank queue analogy (FIFO)
+- 10 min: Introduce queue data structure:
+    - Queue 
+    - Deque (Homework item)
+     - Priority Queues( Just mention)
+     
 
+- 20 min: How it's implemented
+   - Gradual progress from fundamentals (lists)
+   - Better ways to implement
+- 10 min: Applications/Use cases for queues:
+   - Fair scheduling (how we can actually achieve true fairness - priority queue)
+  
 _Further reading_
--  //todo 
+ - Dequeu
+ - priority queue
+ - alternative implementations(using linked list)
+-  https://app.codility.com/programmers/lessons/7-stacks_and_queues/
 ## In-class challenges
 
-- // todo
+- Looking for balancing parenthesis
 - // todo
 
 ## Assignments
-
+ - Implement a queue using a two stacks
 Finish // add hackerrank challenge by Thursday 02/25.
 
 
 ## Further reading
 
 - // Add further reading links
+
+
+Todo
+- Do a jupyter notebook for queues (G)  and stacks(C)  (From 11:30 - 12: 30 dry run)

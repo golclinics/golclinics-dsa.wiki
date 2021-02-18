@@ -1,7 +1,7 @@
 Stacks and Queues
 # 1. Stacks
 ```
-Tuesday: Feb 23, 2021, 7:30 - 9 am EAT
+Tuesday: Feb 23, 2021, 8:00 - 9 am EAT
 ```
 
 ## Content and Plan
@@ -34,7 +34,7 @@ Finish // add hackerrank challenge by Thursday 02/25.
 # 2. Queues
 
 ```
-Thursday: Feb 24, 2021, 7:30 - 9 am EAT
+Thursday: Feb 24, 2021, 8:00 - 9 am EAT
 ```
 
 ## Content and Plan

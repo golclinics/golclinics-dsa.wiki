@@ -8,6 +8,9 @@ Tuesday: Feb 23, 2021, 8:00 - 9 am EAT
 
 > ℹ Have a time keeper
 
+### Tools
+ - Use python and python notebook
+### Lesson plan
 - 5 min: ice-break
 - 10 min: warm up challenge - // todo
 - 10 min: Introduce stack data structure

@@ -12,6 +12,7 @@ Tuesday: Feb 23, 2021, 8:00 - 9 am EAT
 - 10 min: warm up challenge - // todo
 - 10 min: Introduce stack data structure
 - 20 min: How it's implemented
+  - Gradual progress from fundamentals
 - 10 min: Applications/Use cases for stacks
 
 _Further reading_

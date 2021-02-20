@@ -79,13 +79,13 @@ _Further reading_
 - // todo
 
 ## Assignments
- - Implement a queue using a two stacks
-Finish // add hackerrank challenge by Thursday 02/25.
+ - Implement a queue using a two stacks - 
+Finish add hackerrank [challenge](https://www.hackerrank.com/challenges/queue-using-two-stacks/problem) by Monday 03/01.
 
 
 ## Further reading
 
-- // Add further reading links
+- https://introcs.cs.princeton.edu/java/43stack/
 
 
 Todo

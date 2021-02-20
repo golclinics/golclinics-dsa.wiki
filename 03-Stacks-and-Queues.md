@@ -86,6 +86,7 @@ Finish add hackerrank [challenge](https://www.hackerrank.com/challenges/queue-us
 ## Further reading
 
 - https://introcs.cs.princeton.edu/java/43stack/
+- https://medium.com/techie-delight/queue-data-structure-practice-problems-and-interview-questions-f459bf0578db
 
 
 Todo

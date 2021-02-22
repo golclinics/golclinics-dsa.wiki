@@ -29,19 +29,7 @@ Tuesday: Feb 23, 2021, 8:00 - 9 am EAT
 
 - 20 min: How it's implemented
   - Array based implementation:
-       - Cons -> Inefficient:
-            - `push` operation has `O(n)` worst case time complexity because of array resizes
-            - `pop` operation has `O(n)` space complexity. Popping creates "holes" in the array, that are not re-claimed. Re-claiming them
-               leads to `O(n)` worst case time complexity
-        - Pros -> Locality of reference:
-               - Successive pop operations can be first since adjacent cells have already been pre-fetched into the registers
   - LinkedList based implementation
-       - Preferred implementation approach
-         - Props: 
-             - `pop` and `push` operations have `O(1)` time complexity
-             - No "holes" / "tombstones" since nodes are automatically GC'ed and memory re-claimed
-         - Cons:
-             - No locality of reference
   
 - 10 min: Applications/Use cases for stacks:
    - Function invocation (Recursion - later)

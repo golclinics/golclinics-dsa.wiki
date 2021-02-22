@@ -13,15 +13,30 @@ Tuesday: Feb 23, 2021, 8:00 - 9 am EAT
 
 ### Lesson plan
 - 5 min: ice-break
-- 10 min: warm up challenge - // todo
+- 10 min: warm up challenge - Evaluate a mathematical expression
 - 10 min: Introduce stack data structure:
-    - Plates (LIFO)
-    - Browser history
+    - LIFO concept
+    - Stack operations: `push`, `pop`
+    - Example of Stacks
+         - Plates 
+         - Browser history
 
 - 20 min: How it's implemented
-  - Gradual progress from fundamentals (lists)
-   - Better ways to implement:
-              - O(n)
+  - Array based implementation:
+       - Cons -> Inefficient:
+            - `push` operation has `O(n)` worst case time complexity because of array resizes
+            - `pop` operation has `O(n)` space complexity. Popping creates "holes" in the array, that are not re-claimed. Re-claiming them
+               leads to `O(n)` worst case time complexity
+        - Pros -> Locality of reference:
+               - Successive pop operations can be first since adjacent cells have already been pre-fetched into the registers
+  - LinkedList based implementation
+        - Preferred implementation approach
+         - Props: 
+             - `pop` and `push` operations have `O(1)` time complexity
+             - No "holes" / "tombstones" since nodes are automatically GC'ed and memory re-claimed
+         - Cons:
+             - No locality of reference
+  
 - 10 min: Applications/Use cases for stacks:
    - Function invocation (Recursion - later)
   

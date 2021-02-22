@@ -30,7 +30,7 @@ Tuesday: Feb 23, 2021, 8:00 - 9 am EAT
         - Pros -> Locality of reference:
                - Successive pop operations can be first since adjacent cells have already been pre-fetched into the registers
   - LinkedList based implementation
-        - Preferred implementation approach
+       - Preferred implementation approach
          - Props: 
              - `pop` and `push` operations have `O(1)` time complexity
              - No "holes" / "tombstones" since nodes are automatically GC'ed and memory re-claimed

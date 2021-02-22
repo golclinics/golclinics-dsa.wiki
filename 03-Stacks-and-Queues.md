@@ -9,7 +9,7 @@ Tuesday: Feb 23, 2021, 8:00 - 9 am EAT
 > ℹ Have a time keeper
 
 ### Tools
- - Use python and python notebook / notes and code snippets
+ - Use python and python notebook: [Jupyter notebook](https://hub.gke2.mybinder.org/user/jupyterlab-jupyterlab-demo-7ouk8jes/lab/tree/demo)
 
 ### Lesson plan
 - 5 min: ice-break :  This is Better Than That ​

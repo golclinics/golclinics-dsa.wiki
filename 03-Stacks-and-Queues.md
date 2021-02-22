@@ -40,9 +40,6 @@ Tuesday: Feb 23, 2021, 8:00 - 9 am EAT
 - 10 min: Applications/Use cases for stacks:
    - Function invocation (Recursion - later)
   
-
-_Further reading_
-
 ## Assignments
 - Complete [these assignments](https://github.com/golclinics/golclinics-dsa/blob/main/assignments/03-stacks.md)  by Thursday 02/25.
 

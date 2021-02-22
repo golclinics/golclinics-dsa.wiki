@@ -12,12 +12,13 @@ Tuesday: Feb 23, 2021, 8:00 - 9 am EAT
  - Use python and python notebook / notes and code snippets
 
 ### Lesson plan
-- 5 min: ice-break : Pancake lovers:
-  - Suppose you have a stack of pancakes. What can you do?
-     - Eat the pancake on top (you now have one less pancake)
-     - Put another pancake on top (you now have one more pancake)
-     - Check if any pancakes are left (is your plate empty?)
-     - Count the number of pancakes on the plate
+- 5 min: ice-break :  This is Better Than That ​
+
+  - Stranded on a small desert island with Godzilla.​
+  - Your objective is survival.​
+  - You have 4 objects: matchstick, rope, bottle of water and a knife. [2]​
+  -  Rank each object based on usefulness.​
+  - Explain your reasoning.​
 
 - 10 min: warm up challenge - [Evaluate a mathematical expression](https://github.com/golclinics/golclinics-dsa/blob/main/02-stacks-and-queues/stacks/_class_work.md)
 - 10 min: Introduce stack data structure:

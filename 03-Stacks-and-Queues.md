@@ -13,7 +13,7 @@ Tuesday: Feb 23, 2021, 8:00 - 9 am EAT
 
 ### Lesson plan
 - 5 min: ice-break
-- 10 min: warm up challenge - Evaluate a mathematical expression
+- 10 min: warm up challenge - [Evaluate a mathematical expression](https://github.com/golclinics/golclinics-dsa/blob/main/02-stacks-and-queues/stacks/_class_work.md)
 - 10 min: Introduce stack data structure:
     - LIFO concept
     - Stack operations: `push`, `pop`
@@ -42,20 +42,15 @@ Tuesday: Feb 23, 2021, 8:00 - 9 am EAT
   
 
 _Further reading_
--  https://app.codility.com/programmers/lessons/7-stacks_and_queues/
-## In-class challenges
-
-- Looking for balancing parenthesis
-- // todo
 
 ## Assignments
-
-Finish // add hackerrank challenge by Thursday 02/25.
+- Complete [these assignments](https://github.com/golclinics/golclinics-dsa/blob/main/assignments/03-stacks.md)  by Thursday 02/25.
 
 
 ## Further reading
 
-- // Add further reading links
+- https://app.codility.com/programmers/lessons/7-stacks_and_queues/
+
 
 
 # 2. Queues - George

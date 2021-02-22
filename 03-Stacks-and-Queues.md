@@ -39,7 +39,7 @@ Tuesday: Feb 23, 2021, 8:00 - 9 am EAT
 
 
 ## Further reading
-
+- https://introcs.cs.princeton.edu/java/43stack/
 - https://app.codility.com/programmers/lessons/7-stacks_and_queues/
 
 

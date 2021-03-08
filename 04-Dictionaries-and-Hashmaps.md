@@ -53,7 +53,7 @@ Tuesday: March 9th, 2021, 8:00 - 9 am EAT
   
   
 ## Assignments
-- Complete [these assignments](https://github.com/golclinics/golclinics-dsa/blob/main/assignments/03-stacks.md)  by Thursday 02/25.
+- Complete [these assignments](https://github.com/golclinics/golclinics-dsa/blob/main/assignments/05-dictionaries-and-queues.md)  by Thursday 03/11.
 
 
 ## Further reading
@@ -65,7 +65,7 @@ Tuesday: March 9th, 2021, 8:00 - 9 am EAT
 # 2. Implementation of Dictionaries and Hashmaps - George
 
 ```
-Thursday: Feb 24, 2021, 8:00 - 9 am EAT
+Thursday: March 11, 2021, 8:00 - 9 am EAT
 ```
 > ℹ Have a time keeper
 

@@ -16,7 +16,7 @@ Tuesday: March 9th, 2021, 8:00 - 9 am EAT
   - So far we've covered the following data structures: [Arrays, Stacks, Queues, LinkedLists]. What's the favorite data structure and why?
 
 - 10 min: Warm up challenge - [Word Frequency](https://github.com/golclinics/golclinics-dsa/blob/main/05-dictionaries-and-hashmaps/introduction/_class_work.md)
-- 40 min: Introduce symbol tables (Dictionaries):
+- 40 min: Introduce Dictionaries:
     - Key-Value store concept
     - Using an array to store key-value pairs (Numeric keys)
     - Array restrictions for having any arbitrary "keys"
@@ -27,7 +27,7 @@ Tuesday: March 9th, 2021, 8:00 - 9 am EAT
        - Open addressing
     - How do you hash "objects": Properties of a good hash key
     - Properties of a good hash function
-    - Formalizing the `Symbol Table` data structure:
+    - Formalizing the `Dictionaries` data structure:
        - Operations:
            - `void put(key, value)`:   Associate a value with a key
            - `Value get(key)`: Retrieve a value associated with the provided key

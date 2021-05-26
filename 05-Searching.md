@@ -1,4 +1,7 @@
 Linear and Binary Search
+# 0. Pre-Lesson reading
+- Send out reading materials in preparation for the session -(Send out before 8th)
+
 # 1. Linear Search
 ```
 June [11, 15 18] 2021, 8:00 - 9 am EAT

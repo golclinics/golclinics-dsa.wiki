@@ -1,10 +1,10 @@
-Linear and Binary Search
+Insertion Sort
 # 0. Pre-Lesson reading
 - Send out reading materials in preparation for the session -(Send out before 8th)
 
-# 1. Linear Search
+# 1. Insertion sort
 ```
-June [11, 15 18] 2021, 8:00 - 9 am EAT
+June 29 2021, 8:00 - 9 am EAT
 ```
 
 ## Content and Plan
@@ -17,11 +17,15 @@ June [11, 15 18] 2021, 8:00 - 9 am EAT
  -  Python Notebook
 
 ### Lesson plan
-- 5 min: ice-break :  This is Better Than That ​
+- 5 min: ice-break :  Card shuffle
   - ice break one
 
-- 10 min: warm up challenge - 
-
+- Recap the total order concept
+- What is all the sorting about?
+- Introduce concept: 
+  - Stability: stable sorting algorithms maintain the relative order of records with equal keys (i.e., values).
+  - Adaptability: Whether or not the presortedness of the input affects the running time
+- pair with the students to do insertion sort
   
 ## Assignments
 -  Assignment one
@@ -32,7 +36,7 @@ June [11, 15 18] 2021, 8:00 - 9 am EAT
 -  Two
 
 
-# 2. Binary Search
+# 2. Quick Sort
 ```
 June [11, 15 18] 2021, 8:00 - 9 am EAT
 ```

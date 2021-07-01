@@ -62,5 +62,5 @@ July 2 2021, 7:30 - 9 am EAT
 
 ## Further reading
 -  [Sorting algorithms animations](https://www.toptal.com/developers/sorting-algorithms)
--  [Sorting Algorithms](https://www.toptal.com/developers/sorting-algorithms)
+-  [Sorting Algorithms](https://algs4.cs.princeton.edu/20sorting/)
 

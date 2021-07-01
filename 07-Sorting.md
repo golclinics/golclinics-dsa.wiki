@@ -36,9 +36,9 @@ June 29 2021, 8:00 - 9 am EAT
 -  Two
 
 
-# 2. Quick Sort
+# 2. Merge Sort
 ```
-June [11, 15 18] 2021, 8:00 - 9 am EAT
+July 2 2021, 7:30 - 9 am EAT
 ```
 
 ## Content and Plan
@@ -46,9 +46,8 @@ June [11, 15 18] 2021, 8:00 - 9 am EAT
 > ℹ Have a time keeper
 
 ### Tools
- -  Language to use
- -  Replt
- -  Python Notebook
+ -  Language to use: Python
+ -  [Replt](https://replit.com/@liyosi/GoLSorting#main.py)
 
 ### Lesson plan
 - 5 min: ice-break :  This is Better Than That ​
@@ -62,6 +61,6 @@ June [11, 15 18] 2021, 8:00 - 9 am EAT
 
 
 ## Further reading
--  One
--  Two
+-  [Sorting algorithms animations](https://www.toptal.com/developers/sorting-algorithms)
+-  [Sorting Algorithms](https://www.toptal.com/developers/sorting-algorithms)
 

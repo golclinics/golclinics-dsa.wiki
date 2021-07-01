@@ -50,8 +50,19 @@ July 2 2021, 7:30 - 9 am EAT
  -  [Replt](https://replit.com/@liyosi/GoLSorting#main.py)
 
 ### Lesson plan
-- 5 min: ice-break :  This is Better Than That ​
-  - ice break one
+-  Recap:
+   - Sorting principles:
+      - How do you swap two numbers (Exchanges)
+      - How do you compare two things (Comparables)
+      - How do you check if input is already sorted?
+      -  How do you merge two arrays, A, B
+   - Sorting costing model:
+      - Number of compares -> (Comparables and Total Order - Antisymmetry, transitivity, reflexivity)
+      - Number of exchanges
+      - Memory
+   - Selection sort / Insertion sort:
+    -  What's their cost model?
+    - What's their complexity for already sorted array
 
 - 10 min: warm up challenge - 
 

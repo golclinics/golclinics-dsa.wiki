@@ -4,7 +4,7 @@
   - Main "text":
     - [LeetCode](https://leetcode.com)
     - [Geeks4Geeks](https://geeksforgeeks.org)
-    - [http://algorithms.wtf](http://jeffe.cs.illinois.edu/teaching/algorithms/)
+    - [http://jeffe.cs.illinois.edu/teaching/algorithms/](http://jeffe.cs.illinois.edu/teaching/algorithms/)
     - [Visual Algorithms](https://visualgo.net/en)
   - Other recommended:
     - [Prof. Abdul series on Algorithms - YouTube](https://www.youtube.com/watch?v=0IAPZzGSbME&list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O)

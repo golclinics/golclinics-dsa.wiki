@@ -15,3 +15,4 @@
     - https://www.coursera.org/learn/algorithms-part1#syllabus
     - https://www.coursera.org/learn/algorithms-part2#syllabus
     - [TSiege: Technical Interview Cheatsheet](https://gist.github.com/TSiege/cbb0507082bb18ff7e4b)
+    - https://www.coursera.org/learn/coding-interview-preparation
